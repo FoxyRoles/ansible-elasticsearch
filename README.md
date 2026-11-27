@@ -1,7 +1,11 @@
 # ansible-elasticsearch
 
 Installs and configures Elasticsearch on Debian/Ubuntu using systemd.
-Requires Ansible Core 2.15 or newer and root privileges on the managed host.
+
+## Requirements
+
+- `ansible-core` 2.19 or newer.
+- Root privileges on the managed host.
 
 ### Example playbook
 ```yaml

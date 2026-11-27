@@ -1,0 +1,25 @@
+---
+
+galaxy_info:
+  namespace: sunfoxcz
+  role_name: elasticsearch
+  author: Tomas Jacik
+  description: Install and configure Elasticsearch from the Elastic APT repository.
+  company: sunfoxcz
+  license: MIT
+  min_ansible_version: '2.19'
+  platforms:
+    - name: Debian
+      versions:
+        - bookworm
+        - trixie
+    - name: Ubuntu
+      versions:
+        - focal
+        - jammy
+        - noble
+  galaxy_tags:
+    - elasticsearch
+    - search
+
+dependencies: []
